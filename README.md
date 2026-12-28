@@ -30,4 +30,4 @@ HarmoArp сам не звучит: он отдаёт ноты на дорожк�
 - ИИ пишет сцены по описанию словами. Нужен свой ключ [OpenRouter](https://openrouter.ai/keys); Windows хранит его зашифрованным.
 - Обмен сценами: файл `.harmoarp` или код для чата.
 
-Лицензия — [GPL-3.0](LICENSE). VST — торговая марка Steinberg Media Technologies GmbH.
+© 2026 Murkir. Лицензии сторонних библиотек лежат в архиве, в папке `licenses`. VST — торговая марка Steinberg Media Technologies GmbH.
