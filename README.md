@@ -35,7 +35,10 @@ HarmoArp сам не звучит: он отдаёт ноты на дорожк�
 - **Свой MIDI-канал** у мелодии, гармонии, арпеджио и гитары.
 - **MIDI Learn** для сцен, кнопок и крутилок, работает и при закрытом окне.
 - **Нейросеть** пишет сцены и ритмы по описанию. Нужен свой ключ [OpenRouter](https://openrouter.ai/keys), Windows хранит его зашифрованным. Цены моделей видны в настройках.
-- **Обмен сценами:** файл `.harmoarp` или код для чата.
+- **Мои ритмы:** удачный ритм гитары или арпеджио остаётся на полке для всех проектов.
+- **Обмен:** сцены целиком или один ритм, файлом `.harmoarp` или кодом для чата.
+
+![Полка «Мои ритмы»](HarmoArp-my-rhythms.png)
 
 ![Настройки: сила нажатия и педаль](HarmoArp-settings.png)
 
@@ -80,7 +83,8 @@ HarmoArp makes no sound itself: it sends notes to a track with a synth.
 - **Separate MIDI channels** for melody, harmony, arpeggio and guitar.
 - **MIDI Learn** for scenes, buttons and knobs, also with the window closed.
 - **AI** writes scenes and rhythms from a description. You need your own [OpenRouter](https://openrouter.ai/keys) key; Windows keeps it encrypted. Model prices are shown in the settings.
-- **Scene sharing:** a `.harmoarp` file or a chat code.
+- **My rhythms:** keep a good guitar or arpeggio rhythm on a shelf shared by all projects.
+- **Sharing:** whole scenes or a single rhythm, as a `.harmoarp` file or a chat code.
 
 ### Author
 
